@@ -2,6 +2,32 @@ apiVersion: v1
 entries:
   gohoarder:
   - apiVersion: v2
+    appVersion: 0.1.415
+    created: "2026-12-10T04:33:05.194821514Z"
+    description: A universal package cache proxy supporting npm, PyPI, and Go modules
+      with security scanning
+    digest: 1c582c75f18469c95c093cb756b0410cf583b51ae6b28dcd7a9fb280dfe3e6d3
+    home: https://github.com/lukaszraczylo/gohoarder
+    keywords:
+    - package-manager
+    - cache
+    - proxy
+    - npm
+    - pypi
+    - go-modules
+    - security
+    - vulnerability-scanning
+    maintainers:
+    - email: lukasz@raczylo.com
+      name: Lukasz Raczylo
+    name: gohoarder
+    sources:
+    - https://github.com/lukaszraczylo/gohoarder
+    type: application
+    urls:
+    - https://github.com/lukaszraczylo/helm-charts/releases/download/gohoarder-0.1.415/gohoarder-0.1.415.tgz
+    version: 0.1.415
+  - apiVersion: v2
     appVersion: 0.1.414
     created: "2026-12-09T04:14:48.036409417Z"
     description: A universal package cache proxy supporting npm, PyPI, and Go modules
@@ -10554,4 +10580,4 @@ entries:
     urls:
     - https://github.com/lukaszraczylo/helm-charts/releases/download/kubemirror-0.2.8/kubemirror-0.2.8.tgz
     version: 0.2.8
-generated: "2026-12-10T03:43:29.375782107Z"
+generated: "2026-12-10T04:33:05.193148501Z"
