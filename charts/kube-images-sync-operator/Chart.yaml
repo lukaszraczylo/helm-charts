@@ -10,9 +10,9 @@ description: |
 
 type: application
 
-version: 0.5.117
+version: 0.5.118
 
-appVersion: "0.5.117"
+appVersion: "0.5.118"
 
 home: https://github.com/lukaszraczylo/kubernetes-images-sync-operator
 
