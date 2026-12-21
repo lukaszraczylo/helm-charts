@@ -21,7 +21,7 @@ controllerManager:
         - ALL
     image:
       repository: ghcr.io/lukaszraczylo/jobs-manager-operator
-      tag: "0.1.77"
+      tag: "0.1.78"
     resources:
       limits:
         cpu: 500m
