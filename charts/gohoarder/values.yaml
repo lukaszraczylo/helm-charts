@@ -51,17 +51,17 @@ image:
   server:
     repository: ghcr.io/lukaszraczylo/gohoarder-server
     pullPolicy: IfNotPresent
-    tag: "0.1.434"
+    tag: "0.1.435"
 
   frontend:
     repository: ghcr.io/lukaszraczylo/gohoarder-frontend
     pullPolicy: IfNotPresent
-    tag: "0.1.434"
+    tag: "0.1.435"
 
   scanner:
     repository: ghcr.io/lukaszraczylo/gohoarder-scanner
     pullPolicy: IfNotPresent
-    tag: "0.1.434"
+    tag: "0.1.435"
 
 # Service Account
 serviceAccount:
@@ -108,6 +108,8 @@ server:
   #     value: "s3"
   #   - name: GOHOARDER_STORAGE_S3_BUCKET
   #     value: "my-bucket"
+  #   - name: GOHOARDER_DISABLE_TELEMETRY
+  #     value: "1"
   #   - name: GOHOARDER_METADATA_POSTGRESQL_PASSWORD
   #     valueFrom:
   #       secretKeyRef:
@@ -361,7 +363,7 @@ migration:
   image:
     repository: ghcr.io/lukaszraczylo/gohoarder-migrate
     pullPolicy: IfNotPresent
-    tag: "0.1.434"
+    tag: "0.1.435"
 
   # Migration settings
   logLevel: "info"    # debug, info, warn, error
