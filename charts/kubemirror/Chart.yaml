@@ -2,8 +2,8 @@ apiVersion: v2
 name: kubemirror
 description: Kubernetes controller for mirroring resources across namespaces
 type: application
-version: 0.11.3
-appVersion: "0.11.3"
+version: 0.11.5
+appVersion: "0.11.5"
 keywords:
   - kubernetes
   - controller
