@@ -52,9 +52,22 @@ spec:
         env:
         - name: KUBERNETES_CLUSTER_DOMAIN
           value: {{ quote .Values.kubernetesClusterDomain }}
+        - name: GOMEMLIMIT
+          {{- if .Values.controllerManager.manager.env.GOMEMLIMIT }}
+          value: {{ quote .Values.controllerManager.manager.env.GOMEMLIMIT }}
+          {{- else }}
+          valueFrom:
+            resourceFieldRef:
+              containerName: manager
+              resource: limits.memory
+          {{- end }}
         {{- if .Values.controllerManager.manager.env.LOG_LEVEL }}
         - name: LOG_LEVEL
           value: {{ quote .Values.controllerManager.manager.env.LOG_LEVEL }}
+        {{- end }}
+        {{- if not .Values.telemetry.enabled }}
+        - name: OSS_TELEMETRY_DISABLED
+          value: "1"
         {{- end }}
         image: {{ .Values.controllerManager.manager.image.repository }}:{{ .Values.controllerManager.manager.image.tag | default .Chart.AppVersion }}
         livenessProbe:

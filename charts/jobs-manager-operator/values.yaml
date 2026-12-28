@@ -16,22 +16,33 @@ controllerManager:
       LOG_LEVEL: ""
     containerSecurityContext:
       allowPrivilegeEscalation: false
+      readOnlyRootFilesystem: true
+      seccompProfile:
+        type: RuntimeDefault
       capabilities:
         drop:
         - ALL
     image:
       repository: ghcr.io/lukaszraczylo/jobs-manager-operator
-      tag: "0.1.85"
+      tag: "0.1.118"
     resources:
       limits:
         cpu: 500m
-        memory: 128Mi
+        memory: 512Mi
       requests:
         cpu: 10m
         memory: 64Mi
   replicas: 1
   serviceAccount:
     annotations: {}
+
+# Require "create jobs" rights to create or change a ManagedJob (Kubernetes 1.30+)
+admissionPolicy:
+  enabled: false
+
+# Anonymous usage ping at startup
+telemetry:
+  enabled: true
 
 kubernetesClusterDomain: cluster.local
 
@@ -55,3 +66,6 @@ serviceMonitor:
   interval: 30s
   # Scrape timeout
   scrapeTimeout: 10s
+  # The metrics endpoint uses a self-signed certificate unless you provide one
+  tlsConfig:
+    insecureSkipVerify: true
