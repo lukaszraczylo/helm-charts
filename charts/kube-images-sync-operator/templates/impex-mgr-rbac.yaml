@@ -10,18 +10,29 @@ rules:
   resources:
   - pods
   verbs:
-  - create
   - delete
+  - deletecollection
   - get
   - list
-  - patch
-  - update
   - watch
+- apiGroups:
+  - ""
+  resources:
+  - secrets
+  verbs:
+  - create
+- apiGroups:
+  - ""
+  resources:
+  - serviceaccounts
+  verbs:
+  - get
 - apiGroups:
   - apps
   resources:
   - daemonsets
   - deployments
+  - statefulsets
   verbs:
   - get
   - list
