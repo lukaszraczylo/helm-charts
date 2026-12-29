@@ -2,8 +2,8 @@ apiVersion: v2
 name: gohoarder
 description: A universal package cache proxy supporting npm, PyPI, and Go modules with security scanning
 type: application
-version: 0.1.442
-appVersion: "0.1.442"
+version: 0.1.443
+appVersion: "0.1.443"
 keywords:
   - package-manager
   - cache
