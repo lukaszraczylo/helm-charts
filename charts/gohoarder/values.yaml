@@ -44,17 +44,17 @@ image:
   server:
     repository: ghcr.io/lukaszraczylo/gohoarder-server
     pullPolicy: IfNotPresent
-    tag: "0.1.483"
+    tag: "0.1.485"
 
   frontend:
     repository: ghcr.io/lukaszraczylo/gohoarder-frontend
     pullPolicy: IfNotPresent
-    tag: "0.1.483"
+    tag: "0.1.485"
 
   scanner:
     repository: ghcr.io/lukaszraczylo/gohoarder-scanner
     pullPolicy: IfNotPresent
-    tag: "0.1.483"
+    tag: "0.1.485"
 
 serviceAccount:
   create: true
@@ -294,7 +294,7 @@ migration:
   image:
     repository: ghcr.io/lukaszraczylo/gohoarder-migrate
     pullPolicy: IfNotPresent
-    tag: "0.1.483"
+    tag: "0.1.485"
 
   logLevel: "info"    # debug, info, warn, error
   timeout: "5m"       # Maximum time for migrations to complete
