@@ -11247,6 +11247,28 @@ entries:
     version: 0.1.5
   kubemirror:
   - apiVersion: v2
+    appVersion: 0.11.11
+    created: "2026-12-31T03:40:17.725645061Z"
+    description: Kubernetes controller for mirroring resources across namespaces
+    digest: 82c56cae45abd02f3a279619c5b5a9dfd4c4ac8d8c20f220fde8a2a0679902b2
+    home: https://github.com/lukaszraczylo/kubemirror
+    keywords:
+    - kubernetes
+    - controller
+    - mirror
+    - secrets
+    - configmaps
+    maintainers:
+    - email: lukasz@raczylo.com
+      name: Lukasz Raczylo
+    name: kubemirror
+    sources:
+    - https://github.com/lukaszraczylo/kubemirror
+    type: application
+    urls:
+    - https://github.com/lukaszraczylo/helm-charts/releases/download/kubemirror-0.11.11/kubemirror-0.11.11.tgz
+    version: 0.11.11
+  - apiVersion: v2
     appVersion: 0.11.9
     created: "2026-12-30T03:39:35.80648187Z"
     description: Kubernetes controller for mirroring resources across namespaces
@@ -12742,4 +12764,4 @@ entries:
     urls:
     - https://github.com/lukaszraczylo/helm-charts/releases/download/kubemirror-0.2.8/kubemirror-0.2.8.tgz
     version: 0.2.8
-generated: "2026-12-31T03:39:53.180820278Z"
+generated: "2026-12-31T03:40:17.725142719Z"
