@@ -18,7 +18,7 @@ controllerManager:
       workerImage: ""
     image:
       repository: ghcr.io/lukaszraczylo/kubernetes-images-sync-operator
-      tag: "0.5.167"
+      tag: "0.5.168"
     resources:
       limits:
         cpu: 500m
