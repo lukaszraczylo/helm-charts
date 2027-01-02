@@ -8940,6 +8940,26 @@ entries:
     version: 0.0.24
   kube-images-sync:
   - apiVersion: v2
+    appVersion: 0.5.169
+    created: "2027-01-02T03:34:07.363225373Z"
+    description: 'A Helm chart for Kubernetes Images Sync Operator. Kubernetes Images
+      Sync Operator is responsible for backing up and restoring images from a Kubernetes
+      cluster. Its ultimate goal is to provide synchronization of images between multiple
+      environments, quite often air-gapped. It compiles the list of images currently
+      present in the cluster and uploads them to the specified storage. Whenever a
+      new CRD is created - it will try to figure out which images were already uploaded
+      and which are new and upload only the new ones to avoid repetition. '
+    digest: 05360fa490ee9680fbf6f01216fc3312a4e856cb71ab85d19b52b222804340b4
+    home: https://github.com/lukaszraczylo/kubernetes-images-sync-operator
+    maintainers:
+    - email: github-enquiries@raczylo.com
+      name: lukaszraczylo
+    name: kube-images-sync
+    type: application
+    urls:
+    - https://github.com/lukaszraczylo/helm-charts/releases/download/kube-images-sync-0.5.169/kube-images-sync-0.5.169.tgz
+    version: 0.5.169
+  - apiVersion: v2
     appVersion: 0.5.168
     created: "2027-01-01T03:38:34.2897791Z"
     description: 'A Helm chart for Kubernetes Images Sync Operator. Kubernetes Images
@@ -12900,4 +12920,4 @@ entries:
     urls:
     - https://github.com/lukaszraczylo/helm-charts/releases/download/kubemirror-0.2.8/kubemirror-0.2.8.tgz
     version: 0.2.8
-generated: "2027-01-01T03:42:30.290490874Z"
+generated: "2027-01-02T03:34:07.362714677Z"
